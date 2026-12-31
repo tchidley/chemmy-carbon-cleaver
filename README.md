@@ -4,6 +4,8 @@ Interactive chemistry game: blast a tumbling cyclopropane with a ray gun, break 
 
 **Shoot the bond. Break the molecule. Read the SMILES.**
 
+**Play it live:** https://tchidley.github.io/chemmy-carbon-cleaver/
+
 ## How to play
 
 - A molecule spawns at the top of the playing grid and slowly tumbles as it falls.
